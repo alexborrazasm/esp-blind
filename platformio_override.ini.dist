@@ -1,0 +1,6 @@
+; Copy this to platformio_override.ini (gitignored) and fill in your real
+; values - PlatformIO merges it on top of platformio.ini automatically.
+[env:lolin32-ota]
+upload_port = esp-blind-XXXXXX.local
+upload_flags =
+    --auth=your-real-password
